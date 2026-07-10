@@ -1,0 +1,6 @@
+{
+  "name": "Voice Calculator",
+  "description": "A dark, highly polished calculator with voice controls, custom themes, and scientific notation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Left: Plus Operator -->
+    <path
+        android:fillColor="#F29C38"
+        android:pathData="M32,50 L44,50 M38,44 L38,56"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#F29C38" />
+
+    <!-- Right: Equals Operator -->
+    <path
+        android:fillColor="#F29C38"
+        android:pathData="M64,47 L76,47 M64,53 L76,53"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#F29C38" />
+
+    <!-- Center: Premium Microphone Capsule -->
+    <!-- Mic body -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M48,38 C48,32 60,32 60,38 L60,52 C60,58 48,58 48,52 Z" />
+    
+    <!-- Mic stand curve -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,48 C42,60 66,60 66,48"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+
+    <!-- Mic stand stem and base -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,58 L54,68 M46,68 L62,68"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF" />
+        
+</vector>
